@@ -113,7 +113,7 @@
 #role(
   [Transcat], [Cloud Systems Engineer], [August 2020 - August 2022], [Rochester, NY, USA],
   (
-    [Built a Jenkins CI/CD pipeline for a microservices application on AWS ECS.],
+    [Built a Jenkins continuous integration/continuous delivery (CI/CD) pipeline for microservices on AWS ECS.],
     [Migrated infrastructure to CloudFormation, and implemented a SOX-compliant Linux backup and patching solution using AWS Backup and Systems Manager.],
     [Integrated Datadog monitoring and performance dashboards for enterprise applications.],
   ),
@@ -145,11 +145,8 @@
 
 #section("TECHNICAL SKILLS", top_gap: 6pt)
 #inline-item([Programming Languages], [Go, TypeScript, Python])
-#wrapped-inline-item(
-  [Cloud & Infrastructure as Code],
-  [AWS, AWS CDK, CloudFormation, AWS ECS, AWS Fargate, S3, IAM, CloudWatch,],
-  [AppConfig, Step Functions, AWS Backup, Systems Manager],
-)
+#inline-item([Infrastructure as Code], [AWS CDK, CloudFormation])
+#inline-item([Cloud], [AWS, ECS, Fargate, S3, IAM, CloudWatch, AppConfig, Step Functions, AWS Backup, Systems Manager])
 #inline-item([CI/CD & Automation], [Jenkins, Docker])
 #inline-item([Systems Engineering], [Linux, VMware, NGINX, Windows IIS, Fastly])
 #inline-item([Observability & Data Platforms], [Datadog, Grafana, Graylog, Zabbix, PRTG, Opserver, Redis, Elasticsearch, Riak])
@@ -157,7 +154,7 @@
 #section("EDUCATION", top_gap: 6pt)
 #block(above: 0pt, below: 4pt)[
   #text(weight: "bold", size: 9.7pt)[Rochester Institute of Technology]
-  #text(weight: "medium", size: 9.7pt)[| M.S. in Computer Science (\~50% completed) #h(1fr)#box[Fall 2021 - Ongoing]]
+  #text(weight: "medium", size: 9.7pt)[| Master of Science (M.S.) in Computer Science (\~50% completed) #h(1fr)#box[August 2021 - Ongoing]]
 ]
 #text(weight: "bold", size: 9.7pt)[Gallaudet University]
-#text(weight: "medium", size: 9.7pt)[| B.S. in Information Technology #h(1fr)Fall 2018 - May 2020]
+#text(weight: "medium", size: 9.7pt)[| Bachelor of Science (B.S.) in Information Technology #h(1fr)August 2018 - May 2020]
