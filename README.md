@@ -24,7 +24,7 @@ parse it cleanly:
 
 - Standard section headings: Summary, Professional Experience, Research Experience,
   Technical Skills, Education
-- Labeled contact fields and plain-text URLs
+- Contact line in the page body, not a page header, with plain-text URLs
 - ASCII text layer: no smart quotes, ligatures, or hyphenation. The only
   non-ASCII glyph is the bullet
 - Full month names and reverse-chronological roles

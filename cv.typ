@@ -2,7 +2,7 @@
 // Build: typst compile cv.typ
 // ATS affordances are deliberate - keep them when editing:
 //   * standard section headings (SUMMARY / PROFESSIONAL EXPERIENCE / RESEARCH EXPERIENCE / TECHNICAL SKILLS / EDUCATION)
-//   * labeled contact fields, plain-text URLs, smart quotes disabled (ASCII apostrophes/hyphens)
+//   * contact line in the page body (not a page header), plain-text URLs, smart quotes disabled (ASCII apostrophes/hyphens)
 //   * full month names in dates, reverse-chronological roles
 //   * no letter-spacing (tracking) on name/headings, no ligatures, no hyphenation
 //   * only non-ASCII glyph in the text layer is the "•" bullet
@@ -85,7 +85,7 @@
   #set align(center)
   #text(weight: "medium", size: 25pt)[Pablo Jakubowicz]
   #v(5pt)
-  #text(size: 9.4pt, fill: muted)[LinkedIn: #link("https://www.linkedin.com/in/pablojakubowicz/")[linkedin.com/in/pablojakubowicz] | Website: #link("https://pablojaku.com")[pablojaku.com]]
+  #text(size: 9.4pt, fill: muted)[#link("https://www.linkedin.com/in/pablojakubowicz/")[linkedin.com/in/pablojakubowicz] | #link("https://github.com/pablojaku")[github.com/pablojaku] | #link("https://pablojaku.com")[pablojaku.com]]
   #v(7pt)
   #line(length: 100%, stroke: 1.4pt + accent)
   #v(2.2pt)
